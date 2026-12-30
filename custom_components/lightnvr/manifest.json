@@ -1,0 +1,13 @@
+{
+  "domain": "lightnvr",
+  "name": "LightNVR",
+  "codeowners": ["@officialxndr"],
+  "config_flow": true,
+  "dependencies": ["http", "frontend"],
+  "documentation": "https://github.com/officialxndr/lightnvr-card",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/officialxndr/lightnvr-card/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

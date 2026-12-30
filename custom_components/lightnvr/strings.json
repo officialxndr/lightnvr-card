@@ -1,0 +1,26 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to LightNVR",
+        "description": "Create an API key on the Users page in LightNVR, then paste it here.",
+        "data": {"url": "LightNVR address", "api_key": "API key", "verify_ssl": "Verify SSL certificate"},
+        "data_description": {"url": "For example http://192.168.1.60:8080"}
+      },
+      "reconfigure": {
+        "title": "Update LightNVR",
+        "description": "Change the address, or paste a new API key.",
+        "data": {"url": "LightNVR address", "api_key": "API key", "verify_ssl": "Verify SSL certificate"}
+      }
+    },
+    "error": {
+      "invalid_url": "Enter a full address that starts with http:// or https://",
+      "invalid_auth": "LightNVR did not accept this API key",
+      "cannot_connect": "Could not reach LightNVR at this address"
+    },
+    "abort": {
+      "already_configured": "This LightNVR server is already set up",
+      "reconfigure_successful": "LightNVR was updated"
+    }
+  }
+}
